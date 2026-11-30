@@ -4,5 +4,5 @@ Manidip Debnath. Findings from two student projects. Course material, submitted 
 
 | Study | Question | Finding |
 | --- | --- | --- |
-| [Classifier](classifier/README.md) | Do the usual explanations for a small network hold up? | Not all of them |
-| [Small GPT](gpt/README.md) | Is a longer context really better? | The better score came from how it was measured |
+| [Classifier](ai-portfolio/classifier/README.md) | Do the usual explanations for a small network hold up? | Not all of them |
+| [Small GPT](ai-portfolio/gpt/README.md) | Is a longer context really better? | The better score came from how it was measured |
